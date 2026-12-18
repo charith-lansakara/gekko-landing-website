@@ -1,0 +1,306 @@
+[
+  {
+    "id": 1,
+    "title": "Lead & Sales Management",
+    "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+    "img": "/images/service/h1-service-1.png",
+    "imgSm": "/img/icons/services-10-icons-1.svg",
+    "bgImg": "/images/service/h1-service-1.png",
+    "bgImg2": "/images/service/h3-service-1.png",
+    "iconName": "tji-optimization",
+    "svg": "/images/icons/service-1.svg",
+
+    "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+    "shortDesc": "Track leads, manage pipelines, assign tasks, update statuses, and improve conversions with a powerful simple CRM to manage leads and customers through one centralized sales system.",
+    "buttonText": "Explore Sales CRM",
+	"desc1": "Brolly show off show off pick your nose and blow off well A bit of how’s your father tomfoolery blimey, me old mucker starkers Queen’s English dropped a clanger bite your arm spiffing good time burke Why chancer. Hotpot bum bag cracking goal young delinquent naff bugger cup of chars bender loo it’s all gone to pot the nancy cheeky.",
+    "desc2": "At public school cras bog some dodgy chav Richard Why argy bargy vagabon William bender matie boy, off his nut chancer Jeffrey up the kyver say mufty you mug ummm telling pear shaped Oxford owt to do with me do one so said are you taking his.",
+    "totalProject": "10 Projects",
+    "process": {
+      "title": "Services Process",
+      "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+      "img": "/img/services/service-details.jpg",
+      "imgSm": "/img/icons/services-10-icons-2.svg",
+      "bgImg": "/images/service/h1-service-1.webp",
+      "bgImg2": "/images/service/h3-service-1.webp",
+      "iconName": "flaticon-ux-design ",
+      "svg": "/images/icons/service-1.svg",
+
+      "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+      "processItems": [
+        "Reinvent Your Business to Better",
+        "Pioneering the Internet's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "title": "Team & Workforce Management",
+    "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+    "img": "/images/service/h1-service-2.png",
+    "imgSm": "/img/icons/services-10-icons-3.svg",
+    "bgImg": "/images/service/h1-service-2.png",
+    "bgImg2": "/images/service/h3-service-2.png",
+    "iconName": "tji-strategic",
+    "svg": "/images/icons/service-2.svg",
+
+    "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+    "shortDesc": "Manage users, departments, roles, targets, break logs, and workforce productivity with complete operational visibility and centralized team control.",
+    "buttonText": "Manage Teams",
+	"desc1": "Brolly show off show off pick your nose and blow off well A bit of how’s your father tomfoolery blimey, me old mucker starkers Queen’s English dropped a clanger bite your arm spiffing good time burke Why chancer. Hotpot bum bag cracking goal young delinquent naff bugger cup of chars bender loo it’s all gone to pot the nancy cheeky.",
+    "desc2": "At public school cras bog some dodgy chav Richard Why argy bargy vagabon William bender matie boy, off his nut chancer Jeffrey up the kyver say mufty you mug ummm telling pear shaped Oxford owt to do with me do one so said are you taking his.",
+    "totalProject": "11 Projects",
+    "process": {
+      "title": "Services Process",
+      "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+      "img": "/img/services/service-details.jpg",
+      "imgSm": "/img/icons/services-10-icons-1.svg",
+      "bgImg": "/images/service/h1-service-1.webp",
+      "bgImg2": "/images/service/h3-service-1.webp",
+      "iconName": "flaticon-design",
+      "svg": "/images/icons/service-2.svg",
+
+      "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+      "processItems": [
+        "Reinvent Your Business to Better",
+        "Pioneering the Internet's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "title": "Reporting & Performance Analytics",
+    "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+    "img": "/images/service/h1-service-3.png",
+    "imgSm": "/img/icons/services-10-icons-1.svg",
+    "bgImg": "/images/service/h1-service-3.png",
+    "bgImg2": "/images/service/h3-service-3.png",
+    "iconName": "tji-leadership",
+    "svg": "/images/icons/service-3.svg",
+
+    "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+    "shortDesc": "Monitor sales performance, lead sources, utilization, and operational efficiency with real-time dashboards, analytics, and performance insights.",
+    "buttonText": "View Insights",
+	"desc1": "Brolly show off show off pick your nose and blow off well A bit of how’s your father tomfoolery blimey, me old mucker starkers Queen’s English dropped a clanger bite your arm spiffing good time burke Why chancer. Hotpot bum bag cracking goal young delinquent naff bugger cup of chars bender loo it’s all gone to pot the nancy cheeky.",
+    "desc2": "At public school cras bog some dodgy chav Richard Why argy bargy vagabon William bender matie boy, off his nut chancer Jeffrey up the kyver say mufty you mug ummm telling pear shaped Oxford owt to do with me do one so said are you taking his.",
+    "totalProject": "15 Projects",
+    "process": {
+      "title": "Services Process",
+      "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+      "img": "/img/services/service-details.jpg",
+      "imgSm": "/img/icons/services-10-icons-1.svg",
+      "bgImg": "/images/service/h1-service-1.webp",
+      "bgImg2": "/images/service/h3-service-1.webp",
+      "iconName": "flaticon-design",
+      "svg": "/images/icons/service-3.svg",
+
+      "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+      "processItems": [
+        "Reinvent Your Business to Better",
+        "Pioneering the Internet's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "title": "Collaboration & Internal Operations",
+    "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+    "img": "/images/service/h1-service-4.png",
+    "imgSm": "/img/icons/services-10-icons-1.svg",
+    "bgImg": "/images/service/h1-service-4.png",
+    "bgImg2": "/images/service/h3-service-4.png",
+    "iconName": "tji-business",
+    "svg": "/images/icons/service-1.svg",
+
+    "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+    "shortDesc": "Streamline projects, reminders, ticketing, meeting scheduling, and cross-department communication through a fully connected cloud based CRM for remote teams.",
+    "buttonText": "Explore Workspace",
+	"desc1": "Brolly show off show off pick your nose and blow off well A bit of how’s your father tomfoolery blimey, me old mucker starkers Queen’s English dropped a clanger bite your arm spiffing good time burke Why chancer. Hotpot bum bag cracking goal young delinquent naff bugger cup of chars bender loo it’s all gone to pot the nancy cheeky.",
+    "desc2": "At public school cras bog some dodgy chav Richard Why argy bargy vagabon William bender matie boy, off his nut chancer Jeffrey up the kyver say mufty you mug ummm telling pear shaped Oxford owt to do with me do one so said are you taking his.",
+    "totalProject": "10 Projects",
+    "process": {
+      "title": "Services Process",
+      "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+      "img": "/img/services/service-details.jpg",
+      "imgSm": "/img/icons/services-10-icons-1.svg",
+      "bgImg": "/images/service/h1-service-1.webp",
+      "bgImg2": "/images/service/h3-service-1.webp",
+      "iconName": "flaticon-design",
+      "svg": "/images/icons/service-1.svg",
+
+      "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+      "processItems": [
+        "Reinvent Your Business to Better",
+        "Pioneering the Internet's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "title": "Executive growth solutions",
+    "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+    "img": "/images/service/h1-service-5.webp",
+    "imgSm": "/img/icons/services-10-icons-1.svg",
+    "bgImg": "/images/service/h1-service-5.webp",
+    "bgImg2": "/images/service/h3-service-1.webp",
+    "iconName": "tji-executive",
+    "svg": "/images/icons/service-1.svg",
+
+    "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+    "shortDesc": "Refresh outdated websites with modern, appealing designs that align with current brand goals and user expectations.",
+    "buttonText": "Explore Sales CRM",
+	"desc1": "Brolly show off show off pick your nose and blow off well A bit of how’s your father tomfoolery blimey, me old mucker starkers Queen’s English dropped a clanger bite your arm spiffing good time burke Why chancer. Hotpot bum bag cracking goal young delinquent naff bugger cup of chars bender loo it’s all gone to pot the nancy cheeky.",
+    "desc2": "At public school cras bog some dodgy chav Richard Why argy bargy vagabon William bender matie boy, off his nut chancer Jeffrey up the kyver say mufty you mug ummm telling pear shaped Oxford owt to do with me do one so said are you taking his.",
+    "totalProject": "10 Projects",
+    "process": {
+      "title": "Services Process",
+      "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+      "img": "/img/services/service-details.jpg",
+      "imgSm": "/img/icons/services-10-icons-1.svg",
+      "bgImg": "/images/service/h1-service-1.webp",
+      "bgImg2": "/images/service/h3-service-1.webp",
+      "iconName": "flaticon-design",
+      "svg": "/images/icons/service-1.svg",
+
+      "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+      "processItems": [
+        "Reinvent Your Business to Better",
+        "Pioneering the Internet's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "title": "Empowered leadership journey",
+    "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+    "img": "/images/service/h1-service-6.webp",
+    "imgSm": "/img/icons/services-10-icons-1.svg",
+    "bgImg": "/images/service/h1-service-6.webp",
+    "bgImg2": "/images/service/h3-service-1.webp",
+    "iconName": "tji-process",
+    "svg": "/images/icons/service-1.svg",
+
+    "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+    "shortDesc": "Refresh outdated websites with modern, appealing designs that align with current brand goals and user expectations.",
+    "buttonText": "Explore Sales CRM",
+	"desc1": "Brolly show off show off pick your nose and blow off well A bit of how’s your father tomfoolery blimey, me old mucker starkers Queen’s English dropped a clanger bite your arm spiffing good time burke Why chancer. Hotpot bum bag cracking goal young delinquent naff bugger cup of chars bender loo it’s all gone to pot the nancy cheeky.",
+    "desc2": "At public school cras bog some dodgy chav Richard Why argy bargy vagabon William bender matie boy, off his nut chancer Jeffrey up the kyver say mufty you mug ummm telling pear shaped Oxford owt to do with me do one so said are you taking his.",
+    "totalProject": "10 Projects",
+    "process": {
+      "title": "Services Process",
+      "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+      "img": "/img/services/service-details.jpg",
+      "imgSm": "/img/icons/services-10-icons-1.svg",
+      "bgImg": "/images/service/h1-service-1.webp",
+      "bgImg2": "/images/service/h3-service-1.webp",
+      "iconName": "flaticon-design",
+      "svg": "/images/icons/service-1.svg",
+
+      "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+      "processItems": [
+        "Reinvent Your Business to Better",
+        "Pioneering the Internet's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First"
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "title": "Strategic planning & execution",
+    "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+    "img": "/images/service/h1-service-2.webp",
+    "imgSm": "/img/icons/services-10-icons-3.svg",
+    "bgImg": "/images/service/h1-service-2.webp",
+    "bgImg2": "/images/service/h3-service-2.webp",
+    "iconName": "tji-strategic",
+    "svg": "/images/icons/service-2.svg",
+
+    "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+    "shortDesc": "Set up user-friendly CMS solutions like WordPress or custom-built options so clients can manage content  easily.",
+    "buttonText": "Explore Sales CRM",
+	"desc1": "Brolly show off show off pick your nose and blow off well A bit of how’s your father tomfoolery blimey, me old mucker starkers Queen’s English dropped a clanger bite your arm spiffing good time burke Why chancer. Hotpot bum bag cracking goal young delinquent naff bugger cup of chars bender loo it’s all gone to pot the nancy cheeky.",
+    "desc2": "At public school cras bog some dodgy chav Richard Why argy bargy vagabon William bender matie boy, off his nut chancer Jeffrey up the kyver say mufty you mug ummm telling pear shaped Oxford owt to do with me do one so said are you taking his.",
+    "totalProject": "11 Projects",
+    "process": {
+      "title": "Services Process",
+      "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+      "img": "/img/services/service-details.jpg",
+      "imgSm": "/img/icons/services-10-icons-1.svg",
+      "bgImg": "/images/service/h1-service-1.webp",
+      "bgImg2": "/images/service/h3-service-1.webp",
+      "iconName": "flaticon-design",
+      "svg": "/images/icons/service-2.svg",
+
+      "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+      "processItems": [
+        "Reinvent Your Business to Better",
+        "Pioneering the Internet's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "title": "Leadership executive coaching",
+    "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+    "img": "/images/service/h1-service-3.webp",
+    "imgSm": "/img/icons/services-10-icons-1.svg",
+    "bgImg": "/images/service/h1-service-3.webp",
+    "bgImg2": "/images/service/h3-service-3.webp",
+    "iconName": "tji-leadership",
+    "svg": "/images/icons/service-3.svg",
+
+    "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+    "shortDesc": "Build and integrate APIs to connect websites with third-party applications, enhancing functionality and performance.",
+    "buttonText": "Explore Sales CRM",
+	"desc1": "Brolly show off show off pick your nose and blow off well A bit of how’s your father tomfoolery blimey, me old mucker starkers Queen’s English dropped a clanger bite your arm spiffing good time burke Why chancer. Hotpot bum bag cracking goal young delinquent naff bugger cup of chars bender loo it’s all gone to pot the nancy cheeky.",
+    "desc2": "At public school cras bog some dodgy chav Richard Why argy bargy vagabon William bender matie boy, off his nut chancer Jeffrey up the kyver say mufty you mug ummm telling pear shaped Oxford owt to do with me do one so said are you taking his.",
+    "totalProject": "15 Projects",
+    "process": {
+      "title": "Services Process",
+      "titleLarge": "Strategic planning and execution in the comprehensive process of formulating goals",
+      "img": "/img/services/service-details.jpg",
+      "imgSm": "/img/icons/services-10-icons-1.svg",
+      "bgImg": "/images/service/h1-service-1.webp",
+      "bgImg2": "/images/service/h3-service-1.webp",
+      "iconName": "flaticon-design",
+      "svg": "/images/icons/service-3.svg",
+
+      "desc": "In today's dynamic business environment, to know to success lies strategic planning and operationals business success execution.",
+      "processItems": [
+        "Reinvent Your Business to Better",
+        "Pioneering the Internet's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First",
+        "Pioneering the Design World's First"
+      ]
+    }
+  }
+]
